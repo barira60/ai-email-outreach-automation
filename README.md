@@ -81,19 +81,19 @@ Google Sheets (Update Status)
 
 ### n8n Workflow
 
-![Workflow](images/workflow.png)
+![Workflow](workflow.PNG)
 
-### Google Sheet (before email)
+### Google Sheet (Before Email)
 
-![Google Sheet](images/before email.png)
+![Google Sheet Before](before%20email.PNG)
 
-### Google Sheet (after email)
+### Google Sheet (After Email)
 
-![Google Sheet](images/after email.png)
+![Google Sheet After](after%20email.PNG)
 
 ### Generated Email
 
-![Generated Email](images/email.png)
+![Generated Email](email.PNG)
 
 ---
 
